@@ -1,0 +1,206 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.pages-section {
+  padding-top: 24px;
+  @include media(to-desktop) {
+    padding-bottom: 32px;
+  }
+
+  @include media(desktop) {
+    padding-bottom: 56px;
+  }
+
+  h1 {
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 24px;
+
+    @include media(to-desktop) {
+      font-size: 40px;
+    }
+
+    @include media(desktop) {
+      font-size: 48px;
+    }
+  }
+
+  h2 {
+    margin-top: 32px;
+    margin-bottom: 24px;
+    font-weight: 400;
+
+    @include media(to-desktop) {
+      font-size: 36px;
+    }
+
+    @include media(desktop) {
+      font-size: 40px;
+    }
+  }
+
+  pre,
+  a,
+  li,
+  p {
+    font-weight: 400;
+
+    @include media(to-desktop) {
+      font-size: 16px;
+    }
+
+    @include media(desktop) {
+      font-size: 20px;
+    }
+  }
+
+  a {
+    display: inline;
+    word-wrap: break-word;
+  }
+
+  ul {
+    list-style-type: disc;
+
+    @include media(to-desktop) {
+      padding-left: 26px;
+    }
+
+    @include media(desktop) {
+      padding-left: 36px;
+    }
+  }
+
+  .underline {
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+  }
+
+  .back-btn {
+    display: flex;
+    align-items: center;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    gap: 8px;
+    border: 2px solid #6d02b0;
+    border-radius: 8px;
+    padding: 8px;
+    width: fit-content;
+    transition: background-color 300ms ease;
+
+    @include media(to-desktop) {
+      font-size: 16px;
+      margin-bottom: 46px;
+    }
+
+    @include media(desktop) {
+      font-size: 20px;
+      margin-bottom: 70px;
+    }
+
+    &:hover,
+    &:focus {
+      background-color: #8925c5;
+    }
+  }
+
+  .back {
+    transform: rotate(180deg);
+    width: 17px;
+    height: 26px;
+  }
+
+  .subtitle {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    font-weight: 500;
+
+    @include media(to-desktop) {
+      font-size: 20px;
+    }
+
+    @include media(desktop) {
+      font-size: 24px;
+    }
+  }
+
+  .subtitle-small {
+    margin-top: 16px;
+    margin-bottom: 12px;
+    font-weight: 400;
+
+    @include media(to-desktop) {
+      font-size: 20px;
+    }
+
+    @include media(desktop) {
+      font-size: 32px;
+    }
+
+    .subtitle-s {
+      margin-top: 12px;
+      margin-bottom: 12px;
+
+      @include media(to-desktop) {
+        font-weight: 500;
+        font-size: 16px;
+      }
+
+      @include media(desktop) {
+        font-weight: 600;
+        font-size: 20px;
+      }
+    }
+  }
+
+  .cormorant {
+    @include media(to-desktop) {
+      font-family: 'Cormorant Garamond', serif;
+    }
+  }
+
+  .mb-12 {
+    margin-bottom: 12px;
+  }
+
+  .bold {
+    font-weight: 700;
+  }
+
+  .ff {
+    @include media(desktop) {
+      font-family: 'Cormorant Garamond', serif;
+    }
+  }
+
+  .italic {
+    @include media(to-desktop) {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 32px;
+      font-weight: 400;
+    }
+  }
+
+  .ff-2 {
+    @include media(desktop) {
+      font-family: 'Lora', serif;
+    }
+  }
+}
+
+.pages-container {
+  margin: 0 auto;
+
+  @include media(to-desktop) {
+    width: 373px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  @include media(desktop) {
+    width: 1442px;
+    padding-right: 121px;
+    padding-left: 121px;
+  }
+}

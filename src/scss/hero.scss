@@ -1,0 +1,113 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.hero-section {
+  background-image: linear-gradient(
+    180deg,
+    #ab25da 0%,
+    #63207d 32.69%,
+    #1f1e25 100%
+  );
+
+  @include media(to-desktop) {
+    padding-top: 92px;
+    padding-bottom: 40px;
+  }
+
+  @include media(desktop) {
+    padding-top: 239px;
+    padding-bottom: 116px;
+  }
+}
+
+.hero-container {
+  @include media(desktop) {
+    padding-left: 226px;
+    padding-right: 226px;
+  }
+}
+
+.hero-text {
+  text-align: center;
+  margin-bottom: 24px;
+  font-weight: 500;
+
+  @include media(to-desktop) {
+    font-size: 20px;
+  }
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}
+
+.hero-btn-wrapper {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+
+  @include media(to-desktop) {
+    margin-top: 54px;
+  }
+
+  @include media(desktop) {
+    margin-top: 64px;
+  }
+}
+
+.hero-btn {
+  font-weight: 500;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 300ms ease;
+
+  @include media(to-desktop) {
+    height: 52px;
+    font-size: 16px;
+  }
+
+  @include media(desktop) {
+    height: 57px;
+    font-size: 20px;
+  }
+}
+
+.hero-book {
+  background-color: #6d02b0;
+  border: none;
+
+  @include media(to-desktop) {
+    width: 163px;
+  }
+
+  @include media(desktop) {
+    width: 196px;
+  }
+
+  &:hover,
+  &:focus {
+    background-color: #8925c5;
+  }
+}
+
+.hero-explore {
+  background-color: transparent;
+  border: 4px solid #6d02b0;
+  transition: all 300ms ease;
+
+  @include media(to-desktop) {
+    width: 155px;
+  }
+
+  @include media(desktop) {
+    width: 186px;
+  }
+
+  &:hover,
+  &:focus {
+    background-color: #6d02b0;
+  }
+}

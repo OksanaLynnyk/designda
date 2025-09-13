@@ -1,0 +1,83 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.coaches-container {
+  @include media(to-desktop) {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  @include media(desktop) {
+    padding-left: 110px;
+    padding-right: 110px;
+  }
+}
+
+.coaches-list {
+  display: flex;
+  gap: 34px;
+
+  @include media(to-desktop) {
+    flex-direction: column;
+  }
+
+  @include media(desktop) {
+    align-items: center;
+  }
+}
+
+.coaches-item {
+  border: 6px solid #436eaf;
+  border-radius: 8px;
+
+  @include media(to-desktop) {
+    height: 424px;
+  }
+
+  @include media(desktop) {
+    height: 450px;
+  }
+}
+
+.coaches-img {
+  border-radius: 8px 8px 0 0;
+
+  @include media(to-desktop) {
+    width: 343px;
+    height: 320px;
+  }
+
+  @include media(desktop) {
+    width: 372px;
+    height: 330px;
+  }
+}
+
+.coaches-wrapper {
+  background-color: #436eaf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  @include media(to-desktop) {
+    height: 98px;
+  }
+
+  @include media(desktop) {
+    height: 114px;
+  }
+}
+
+.coaches-text {
+  font-weight: 400;
+  text-align: center;
+
+  @include media(to-desktop) {
+    font-size: 20px;
+  }
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}

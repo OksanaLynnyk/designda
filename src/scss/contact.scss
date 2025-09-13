@@ -1,0 +1,71 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.section-contact {
+  @include media(to-desktop) {
+    padding-bottom: 80px;
+  }
+
+  @include media(desktop) {
+    padding-bottom: 120px;
+  }
+}
+
+.contact-text {
+  font-weight: 500;
+
+  text-align: center;
+  @include media(to-desktop) {
+    font-size: 20px;
+  }
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}
+
+.contact-mail {
+  font-weight: 400;
+  text-align: center;
+  background-image: linear-gradient(312deg, #e59cff 0%, #a623d5 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 300ms ease;
+
+  @include media(to-desktop) {
+    font-size: 20px;
+  }
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+
+  &:hover,
+  &:focus {
+    transform: scale(1.1);
+  }
+}
+
+.contact-list {
+  display: flex;
+  margin-top: 24px;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+
+  @include media(to-desktop) {
+    width: 290px;
+  }
+
+  @include media(desktop) {
+    gap: 8px;
+  }
+}
+
+.contact-company {
+  @include media(to-desktop) {
+    padding-right: 84px;
+  }
+}

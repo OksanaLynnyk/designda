@@ -1,0 +1,115 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.mentorship-list {
+  display: flex;
+  gap: 40px;
+
+  @include media(to-desktop) {
+    flex-direction: column;
+  }
+
+  @include media(desktop) {
+    align-items: center;
+  }
+}
+
+.mentorship-item {
+  padding: 30px;
+  border-radius: 8px;
+
+  &:first-of-type {
+    border: 4px solid #436eaf;
+  }
+
+  &:nth-of-type(2) {
+    border: 4px solid #9e5eb4;
+    position: relative;
+  }
+
+  &:nth-of-type(3) {
+    border: 4px solid #b45e81;
+  }
+
+  @include media(desktop) {
+    width: 374px;
+  }
+}
+
+.mentorship-name {
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 16px;
+
+  @include media(to-desktop) {
+    font-size: 20px;
+  }
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}
+
+.mentorship-price {
+  display: block;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 24px;
+
+  @include media(to-desktop) {
+    font-size: 20px;
+  }
+
+  @include media(desktop) {
+    font-size: 24px;
+  }
+}
+
+.mentorship-item-list {
+  list-style-type: disc;
+  padding-left: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mentorship-link {
+  background-color: #6d02b0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+  margin-left: auto;
+  margin-right: auto;
+  transition: background-color 300ms ease;
+
+  &.first-link {
+    @include media(to-desktop) {
+      margin-top: 62px;
+    }
+  }
+
+  &:hover,
+  &:focus {
+    background-color: #8925c5;
+  }
+
+  @include media(to-desktop) {
+    width: 106px;
+    height: 52px;
+  }
+
+  @include media(desktop) {
+    width: 124px;
+    height: 57px;
+  }
+}
+
+.mentorship-img {
+  width: 128px;
+  height: 107px;
+  position: absolute;
+  top: -14px;
+  right: -22px;
+}
